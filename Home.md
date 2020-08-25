@@ -52,7 +52,7 @@ This AI powered backend system can be later connected to the inventory database 
 
 # Flow
 
-![](doc/source/images/architecture.png)
+![](https://github.com/IBM/online_order_processing_during_pandemics/blob/master/doc/source/images/architecture.png)
 
 1. Feed the data to Watson Assistant service.
 2. Convert the text into Intents, Entities & enable conversation.
